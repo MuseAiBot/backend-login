@@ -1,5 +1,8 @@
 <div align="center">
 # backend-login
+
+![Backend Login](assets/hero.svg)
+
 > Backend login space for Muse AI: login only, 18+ and terms gate, per-user custom profiles.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
