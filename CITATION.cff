@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use backend-login, please cite it as below."
+type: software
+title: backend-login
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Backend login space for Muse AI: login only, 18+ and terms gate, per-user custom profiles."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/backend-login"
+url: "https://museaibot.github.io/backend-login/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
